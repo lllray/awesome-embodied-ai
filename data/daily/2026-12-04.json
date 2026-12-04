@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-04",
+  "total_skills": 4701,
+  "total_stars": 2960572,
+  "new_today": 54,
+  "top_gainers": [
+    {
+      "name": "mudler/LocalAI",
+      "stars": 44075,
+      "delta": 544,
+      "url": "https://github.com/mudler/LocalAI",
+      "description": ":robot: The free, Open Source alternative to OpenAI, Claude and others. Self-hosted and local-first. Drop-in replacement,  running on consumer-grade hardware. No GPU required. Runs gguf, transformers, diffusers and many more. Features: Generate Text, MCP, Audio, Video, Images, Voice Cloning, Distributed, P2P and decentralized inference"
+    },
+    {
+      "name": "cactus-compute/needle",
+      "stars": 14405,
+      "delta": 369,
+      "url": "https://github.com/cactus-compute/needle",
+      "description": "Foundation model for tiny devices; 14mb, 26m params, 1-6k toks/sec on mobiles, wearables smart home and robots."
+    },
+    {
+      "name": "PhyAgentOS/PhyAgentOS",
+      "stars": 1325,
+      "delta": 306,
+      "url": "https://github.com/PhyAgentOS/PhyAgentOS",
+      "description": "PhyAgentOS is a self-evolving embodied AI operating system built on agentic workflows."
+    },
+    {
+      "name": "OpenSenseNova/SenseNova-RoboRSI",
+      "stars": 1384,
+      "delta": 270,
+      "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+      "description": "A unified framework for building, evaluating, and recursively improving embodied agents. 🚀 Code release coming soon."
+    },
+    {
+      "name": "datawhalechina/dive-into-embodied-ai",
+      "stars": 980,
+      "delta": 219,
+      "url": "https://github.com/datawhalechina/dive-into-embodied-ai",
+      "description": "面向求职与转行的具身智能开源实践教程，用基础知识打底、项目实践贯穿、求职能力收口，帮助学习者从零构建具身智能项目，积累真实工程经验。在线学习网址：https://datawhalechina.github.io/dive-into-embodied-ai"
+    },
+    {
+      "name": "ManfredCh/Lyapunov",
+      "stars": 1683,
+      "delta": 217,
+      "url": "https://github.com/ManfredCh/Lyapunov",
+      "description": "LLM-first, 3D-native robotics and simulation workspace."
+    },
+    {
+      "name": "mit-han-lab/pear",
+      "stars": 1134,
+      "delta": 214,
+      "url": "https://github.com/mit-han-lab/pear",
+      "description": "Training Reasoning Models in Simulation to Natively Use Real Robots"
+    },
+    {
+      "name": "asimovinc/asimov-v1",
+      "stars": 569,
+      "delta": 205,
+      "url": "https://github.com/asimovinc/asimov-v1",
+      "description": "v1 of Asimov, an open-source humanoid robot"
+    },
+    {
+      "name": "eust-w/open-robotics-plugin",
+      "stars": 277,
+      "delta": 205,
+      "url": "https://github.com/eust-w/open-robotics-plugin",
+      "description": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0)."
+    },
+    {
+      "name": "pollen-robotics/microduck",
+      "stars": 14274,
+      "delta": 164,
+      "url": "https://github.com/pollen-robotics/microduck",
+      "description": "A Tiny biped duck robot 🦆"
+    },
+    {
+      "name": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+      "stars": 370,
+      "delta": 164,
+      "url": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+      "description": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！"
+    },
+    {
+      "name": "NVIDIA/skills",
+      "stars": 4331,
+      "delta": 160,
+      "url": "https://github.com/NVIDIA/skills",
+      "description": "Agent Skills for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end."
+    },
+    {
+      "name": "shengshu-ai/Motus2",
+      "stars": 820,
+      "delta": 128,
+      "url": "https://github.com/shengshu-ai/Motus2",
+      "description": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation"
+    },
+    {
+      "name": "General-Sequences/sequence-ai",
+      "stars": 171,
+      "delta": 124,
+      "url": "https://github.com/General-Sequences/sequence-ai",
+      "description": "SequenceLink: open source serving for robot policies on remote GPUs, verified with openpi, LeRobot, GR00T and Octo. An inference layer (CUDA graphs with the same outputs, replicas) and a network layer (a robot's connection to its GPU), on your own GPU or on the hosted SequenceLink platform. pip install sequence-ai"
+    },
+    {
+      "name": "PhyAgentOS/PhyAgentOS-core",
+      "stars": 1862,
+      "delta": 117,
+      "url": "https://github.com/PhyAgentOS/PhyAgentOS-core",
+      "description": "PhyAgentOS is a self-evolving embodied AI operating system built on agentic workflows."
+    },
+    {
+      "name": "huggingface/lerobot",
+      "stars": 29237,
+      "delta": 116,
+      "url": "https://github.com/huggingface/lerobot",
+      "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning"
+    },
+    {
+      "name": "ob-f/OpenBot",
+      "stars": 3857,
+      "delta": 114,
+      "url": "https://github.com/ob-f/OpenBot",
+      "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation."
+    },
+    {
+      "name": "google-deepmind/robotics-antigravity-plugin",
+      "stars": 514,
+      "delta": 112,
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots."
+    },
+    {
+      "name": "leggedrobotics/terrain-grounded-imagination",
+      "stars": 313,
+      "delta": 101,
+      "url": "https://github.com/leggedrobotics/terrain-grounded-imagination",
+      "description": "Terrain Grounded Imagination: a recipe for training humanoid locomotion on sparse and rough terrain through a world model with differentiable heightmap lookups."
+    },
+    {
+      "name": "Robbyant/lingbot-touch",
+      "stars": 935,
+      "delta": 77,
+      "url": "https://github.com/Robbyant/lingbot-touch",
+      "description": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation"
+    },
+    {
+      "name": "Octoday-Hub/Embodied-AI",
+      "stars": 3296,
+      "delta": 74,
+      "url": "https://github.com/Octoday-Hub/Embodied-AI",
+      "description": "星期八 Octoday 「具身智能知识索引与产业地图」"
+    },
+    {
+      "name": "Project-N-E-K-O/N.E.K.O",
+      "stars": 3140,
+      "delta": 74,
+      "url": "https://github.com/Project-N-E-K-O/N.E.K.O",
+      "description": "N.E.K.O. — A proactive, multi-modal AI companion featuring 24/7 ambient awareness, agent capability and an embodied emotional engine."
+    },
+    {
+      "name": "DCDmllm/EmbodiedSkills",
+      "stars": 162,
+      "delta": 74,
+      "url": "https://github.com/DCDmllm/EmbodiedSkills",
+      "description": "A modular embodied-agent runtime for RoboTwin, combining VLM-based grounding, subgoal scheduling, OpenPI/pi0.5 action generation, and execution-time verification."
+    },
+    {
+      "name": "lobehub/awesome-rsi",
+      "stars": 1186,
+      "delta": 72,
+      "url": "https://github.com/lobehub/awesome-rsi",
+      "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety."
+    },
+    {
+      "name": "Always-On-Intelligence/awesome-always-on-personal-intelligence",
+      "stars": 210,
+      "delta": 72,
+      "url": "https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence",
+      "description": "Reading list for the survey Always-On Personal Intelligence: papers, benchmarks, and products on always-on personal AI assistants and LLM agents, covering proactive agents, agent memory, self-evolving agents, wearable AI and smart glasses, GUI and mobile agents, and home robots, organized by Sensing, Memory, and Action."
+    },
+    {
+      "name": "NTUMARS/ODE-POLICY",
+      "stars": 224,
+      "delta": 68,
+      "url": "https://github.com/NTUMARS/ODE-POLICY",
+      "description": "ODE Policy: Robot Learning via Action Dynamics, Not Actions (arXiv:2611.01729)"
+    },
+    {
+      "name": "LuwuDynamics/xgoduck_hardware",
+      "stars": 2101,
+      "delta": 67,
+      "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
+      "description": "Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own."
+    },
+    {
+      "name": "TianxingChen/Embodied-AI-Guide",
+      "stars": 17137,
+      "delta": 65,
+      "url": "https://github.com/TianxingChen/Embodied-AI-Guide",
+      "description": "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide"
+    },
+    {
+      "name": "Roboparty/roboto_origin",
+      "stars": 2963,
+      "delta": 64,
+      "url": "https://github.com/Roboparty/roboto_origin",
+      "description": "Roboto_origin Fully Open-Source DIY Humanoid Robot/萝博头原型机全开源手搓级人形机器人"
+    },
+    {
+      "name": "ImChong/Robotics_Notebooks",
+      "stars": 940,
+      "delta": 58,
+      "url": "https://github.com/ImChong/Robotics_Notebooks",
+      "description": "机器人技术栈知识库，配有学习路线和交互式知识图谱。 / A robotics engineering wiki with learning paths and an interactive knowledge graph."
+    },
+    {
+      "name": "isaac-sim/IsaacLab",
+      "stars": 8794,
+      "delta": 56,
+      "url": "https://github.com/isaac-sim/IsaacLab",
+      "description": "Unified framework for robot learning built on NVIDIA Isaac Sim"
+    },
+    {
+      "name": "RLinf/RLinf",
+      "stars": 5785,
+      "delta": 52,
+      "url": "https://github.com/RLinf/RLinf",
+      "description": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI"
+    },
+    {
+      "name": "HexaFuture/EmbodiedLab",
+      "stars": 76,
+      "delta": 52,
+      "url": "https://github.com/HexaFuture/EmbodiedLab",
+      "description": "Manipulation benchmarks test acting to change; EmbodiedLab tests acting to know. Given only an objective and the apparatus, a robot runs its own experiment in a physics-based lab to find out a result it cannot know in advance. 30 science experiments, scored exactly."
+    },
+    {
+      "name": "zhaorw02/GEM",
+      "stars": 142,
+      "delta": 50,
+      "url": "https://github.com/zhaorw02/GEM",
+      "description": "Official code of GEM: Generative Supervision Helps Embodied Intelligence"
+    },
+    {
+      "name": "dorianborian/sesame-robot",
+      "stars": 5226,
+      "delta": 47,
+      "url": "https://github.com/dorianborian/sesame-robot",
+      "description": "An open and affordable mini quadruped robot based on ESP32."
+    },
+    {
+      "name": "DLR-RM/stable-baselines3",
+      "stars": 14104,
+      "delta": 46,
+      "url": "https://github.com/DLR-RM/stable-baselines3",
+      "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms."
+    },
+    {
+      "name": "changxuanfan/RoboTeam",
+      "stars": 60,
+      "delta": 45,
+      "url": "https://github.com/changxuanfan/RoboTeam",
+      "description": "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time"
+    },
+    {
+      "name": "cactus-compute/cactus",
+      "stars": 6167,
+      "delta": 41,
+      "url": "https://github.com/cactus-compute/cactus",
+      "description": "Quantization, kernels, inference engine for mobiles, wearables, smart home and robots."
+    },
+    {
+      "name": "kairunwen/Awesome-Robot-Use-Agent",
+      "stars": 263,
+      "delta": 39,
+      "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
+      "description": "A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website."
+    },
+    {
+      "name": "NVIDIA/warp",
+      "stars": 7401,
+      "delta": 36,
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    },
+    {
+      "name": "AI-FanGe/Microduck-build-tutorial",
+      "stars": 1943,
+      "delta": 35,
+      "url": "https://github.com/AI-FanGe/Microduck-build-tutorial",
+      "description": "A practical hardware and software setup for a compact RL-powered biped robot."
+    },
+    {
+      "name": "robosimstudio/robosimstudio",
+      "stars": 746,
+      "delta": 35,
+      "url": "https://github.com/robosimstudio/robosimstudio",
+      "description": "An open interactive toolkit that accelerates human and agentic physics-based Real2Sim of Robot Manipulation Tasks"
+    },
+    {
+      "name": "Genesis-Embodied-AI/genesis-world",
+      "stars": 30360,
+      "delta": 34,
+      "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+      "description": "A generative world for general-purpose robotics & embodied AI learning."
+    },
+    {
+      "name": "saki-suzuhara/Gesture-Controlled-Robotic-Arm",
+      "stars": 122,
+      "delta": 32,
+      "url": "https://github.com/saki-suzuhara/Gesture-Controlled-Robotic-Arm",
+      "description": ""
+    },
+    {
+      "name": "haosulab/ManiSkill",
+      "stars": 2957,
+      "delta": 31,
+      "url": "https://github.com/haosulab/ManiSkill",
+      "description": "SAPIEN Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark, led by Hillbot, Inc."
+    },
+    {
+      "name": "RLinf/RPent",
+      "stars": 1853,
+      "delta": 31,
+      "url": "https://github.com/RLinf/RPent",
+      "description": "RPent: Agentic Infrastructure for the Physical World"
+    },
+    {
+      "name": "HexaFuture/HexaShell",
+      "stars": 434,
+      "delta": 31,
+      "url": "https://github.com/HexaFuture/HexaShell",
+      "description": "HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World"
+    },
+    {
+      "name": "roboninecom/SO-ARM102",
+      "stars": 410,
+      "delta": 31,
+      "url": "https://github.com/roboninecom/SO-ARM102",
+      "description": "An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM."
+    },
+    {
+      "name": "sailab-ai/NablaMimic",
+      "stars": 221,
+      "delta": 31,
+      "url": "https://github.com/sailab-ai/NablaMimic",
+      "description": "Ultra-Efficient Humanoid Control with Differentiable Simulation."
+    },
+    {
+      "name": "bulletphysics/bullet3",
+      "stars": 14940,
+      "delta": 30,
+      "url": "https://github.com/bulletphysics/bullet3",
+      "description": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc."
+    }
+  ]
+}
